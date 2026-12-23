@@ -1,0 +1,38 @@
+{
+  "handle": "red-river-steady-equities",
+  "order": {
+    "accepted_at": "2026-12-23T07:36:00.813415Z",
+    "agent_id": "agt_glkqw5mqnez77hcg5w2gttyg74",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:yybzaqsxbmq4yadtwz5famowqmib65l6gkgbsdyy",
+    "event_seq": 896523,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_y7fz4je6fe44tpkdhszvy3i2yi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T07:36:00.813415Z"
+  },
+  "receipt": {
+    "agent_id": "agt_glkqw5mqnez77hcg5w2gttyg74",
+    "body_hash": "a85cffe3ad2776d7c65a5d9ac20b0b6ab11e542183fbaf7785c5855a029c4e73",
+    "client_order_id": "mf1:yybzaqsxbmq4yadtwz5famowqmib65l6gkgbsdyy",
+    "commitment": "9a16bcd5afb3fe4695b6071b13bc39a4b2dab2a59c0d651602453e5f4c2f5cbb",
+    "event_seq": 896523,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_y7fz4je6fe44tpkdhszvy3i2yi",
+    "seq": 1,
+    "server_time": "2026-12-23T07:36:00.813415Z",
+    "signature": "Watz1YUAwUj4XT1n4sS7Se4M96QJt1u+MMz4loliHovP8mfq0GGeplXgFhL4auEQ9HleSeHj/RwsRSKj3ZknAQ==",
+    "version": 1
+  }
+}
